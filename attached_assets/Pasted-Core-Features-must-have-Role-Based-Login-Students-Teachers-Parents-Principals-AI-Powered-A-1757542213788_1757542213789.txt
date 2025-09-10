@@ -1,0 +1,83 @@
+Core Features (must-have)
+
+Role-Based Login – Students, Teachers, Parents, Principals.
+
+AI-Powered Attendance – Facial recognition, QR code, geolocation.
+
+Curriculum & Planner – Syllabus upload, completion tracker, student/teacher planners.
+
+Announcements Dashboard – School/teacher/principal notices, test & exam schedules.
+
+E-Library & E-Notes – Teachers share notes, assignments, study material.
+
+Leave/Absentee System – Students pre-inform teachers of absence; teachers mark leave + assign homework if absent.
+
+🔵 Advanced Features (differentiators)
+
+Adaptive Learning Dashboard – Real-time analytics, personalized insights.
+
+Smart Alerts – Notify parents/teachers about low attendance or performance.
+
+Parent Integration – Real-time reports, progress tracking, feedback channel.
+
+Performance-Based Incentives – Teacher performance tied to class attendance → salary increment tracking by principals.
+
+Gamification for Students – Badges, points, leaderboards, attendance-to-marks conversion.
+
+Teacher Homework Posting – If absent, teachers can still assign tasks.
+
+Test/Exam Announcements – Teachers post test dates, principals post exam schedules.
+
+🟣 Unique & Creative Features (wow factor)
+
+Growth Tree Dashboard 🌳
+
+Students: Tree grows with attendance & progress, fruits = badges.
+
+Teachers: Tree grows with syllabus completion & engagement, fruits = bonus tokens.
+
+Class Tree: Collective growth tree for class performance.
+
+Kalpavriksha UI Layout
+
+Main dashboard = a tree.
+
+Leaves = daily tasks, branches = dashboards, fruits = rewards, roots = profile/settings.
+
+Talent & Innovation Showcase 🎭
+
+Students & teachers share creative works (poems, projects, art, research).
+
+School “Wall of Fame” for recognition.
+
+Student Wellness & Mood Tracker 🌱
+
+Students log moods → AI correlates with attendance & performance.
+
+Alerts for stress/low motivation.
+
+AI Mentor / Virtual Assistant 🤖
+
+Answers student doubts, suggests study resources.
+
+Helps teachers plan lessons & quizzes.
+
+Gamified Creativity Challenges
+
+Monthly innovation/arts/science challenges → extra fruits/badges on Growth Tree.
+
+Eco-Impact Tracker 🌍
+
+Shows paper saved by using e-notes, e-attendance → builds social good angle.
+
+🟡 Future Roadmap (visionary pitch)
+
+Peer Study Groups (AI-Matched) – Students grouped by learning goals.
+
+Wearables/Smart ID Integration – Auto attendance via NFC/wearable.
+
+AI Career Recommender – Suggests skills/courses based on student strengths.
+
+AI Plagiarism/Integrity Check – For assignments & submissions.
+
+Offline Mode + Multilingual Support – Works in low internet areas + multiple languages for inclusivity.
