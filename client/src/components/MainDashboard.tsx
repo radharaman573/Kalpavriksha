@@ -4,12 +4,16 @@ import GrowthTreeDashboard from "./GrowthTreeDashboard"
 import AttendanceTracker from "./AttendanceTracker"
 import AnnouncementCard from "./AnnouncementCard"
 import CurriculumModule from "./CurriculumModule"
+import Analytics from "./Analytics"
+import ELibrary from "./ELibrary"
+import Messages from "./Messages"
+import SchoolBusLocator from "./SchoolBusLocator"
 import ThemeToggle from "./ThemeToggle"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { Calendar, BookOpen, Megaphone, Award, BarChart3, Users, Bell } from "lucide-react"
+import { Calendar, BookOpen, Megaphone, Award, BarChart3, Users, Bell, MessageSquare, Library, Bus } from "lucide-react"
 
 interface MainDashboardProps {
   userRole: 'student' | 'teacher' | 'parent' | 'principal'
@@ -152,11 +156,39 @@ export default function MainDashboard({ userRole, userName, userAvatar }: MainDa
 
         {/* Main Content Tabs */}
         <Tabs value={selectedTab} onValueChange={setSelectedTab} className="space-y-6">
-          <TabsList className="grid w-full grid-cols-4">
-            <TabsTrigger value="overview" data-testid="tab-overview">Overview</TabsTrigger>
-            <TabsTrigger value="attendance" data-testid="tab-attendance">Attendance</TabsTrigger>
-            <TabsTrigger value="curriculum" data-testid="tab-curriculum">Curriculum</TabsTrigger>
-            <TabsTrigger value="announcements" data-testid="tab-announcements">Announcements</TabsTrigger>
+          <TabsList className="grid w-full grid-cols-4 md:grid-cols-8 gap-1">
+            <TabsTrigger value="overview" data-testid="tab-overview" className="flex items-center gap-1">
+              <Award className="h-4 w-4" />
+              <span className="hidden sm:block">Overview</span>
+            </TabsTrigger>
+            <TabsTrigger value="attendance" data-testid="tab-attendance" className="flex items-center gap-1">
+              <Calendar className="h-4 w-4" />
+              <span className="hidden sm:block">Attendance</span>
+            </TabsTrigger>
+            <TabsTrigger value="curriculum" data-testid="tab-curriculum" className="flex items-center gap-1">
+              <BookOpen className="h-4 w-4" />
+              <span className="hidden sm:block">Curriculum</span>
+            </TabsTrigger>
+            <TabsTrigger value="announcements" data-testid="tab-announcements" className="flex items-center gap-1">
+              <Megaphone className="h-4 w-4" />
+              <span className="hidden sm:block">Announcements</span>
+            </TabsTrigger>
+            <TabsTrigger value="analytics" data-testid="tab-analytics" className="flex items-center gap-1">
+              <BarChart3 className="h-4 w-4" />
+              <span className="hidden sm:block">Analytics</span>
+            </TabsTrigger>
+            <TabsTrigger value="elibrary" data-testid="tab-elibrary" className="flex items-center gap-1">
+              <Library className="h-4 w-4" />
+              <span className="hidden sm:block">E-Library</span>
+            </TabsTrigger>
+            <TabsTrigger value="messages" data-testid="tab-messages" className="flex items-center gap-1">
+              <MessageSquare className="h-4 w-4" />
+              <span className="hidden sm:block">Messages</span>
+            </TabsTrigger>
+            <TabsTrigger value="bus" data-testid="tab-bus" className="flex items-center gap-1">
+              <Bus className="h-4 w-4" />
+              <span className="hidden sm:block">Bus Tracker</span>
+            </TabsTrigger>
           </TabsList>
 
           <TabsContent value="overview">
@@ -235,6 +267,22 @@ export default function MainDashboard({ userRole, userName, userAvatar }: MainDa
                 />
               ))}
             </div>
+          </TabsContent>
+
+          <TabsContent value="analytics">
+            <Analytics userRole={userRole} />
+          </TabsContent>
+
+          <TabsContent value="elibrary">
+            <ELibrary userRole={userRole} />
+          </TabsContent>
+
+          <TabsContent value="messages">
+            <Messages userRole={userRole} />
+          </TabsContent>
+
+          <TabsContent value="bus">
+            <SchoolBusLocator userRole={userRole} />
           </TabsContent>
         </Tabs>
       </div>
