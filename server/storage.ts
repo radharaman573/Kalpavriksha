@@ -301,7 +301,7 @@ export class DatabaseStorage implements IStorage {
             eq(announcements.isActive, true),
             or(
               eq(announcements.targetAudience, 'all'),
-              eq(announcements.targetAudience, targetAudience)
+              eq(announcements.targetAudience, targetAudience as any)
             )
           )
         )
