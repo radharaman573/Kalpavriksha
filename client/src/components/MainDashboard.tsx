@@ -104,7 +104,7 @@ export default function MainDashboard({ userRole, userName, userAvatar }: MainDa
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-full bg-background">
       <Header 
         userRole={userRole}
         userName={userName}
