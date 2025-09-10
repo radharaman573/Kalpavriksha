@@ -294,20 +294,25 @@ export class DatabaseStorage implements IStorage {
   }
 
   async getAnnouncements(targetAudience?: string, limit = 50): Promise<Announcement[]> {
-    let query = db.select().from(announcements).where(eq(announcements.isActive, true));
-    
     if (targetAudience && targetAudience !== 'all') {
-      query = query.where(
-        or(
-          eq(announcements.targetAudience, 'all'),
-          eq(announcements.targetAudience, targetAudience)
+      return await db.select().from(announcements)
+        .where(
+          and(
+            eq(announcements.isActive, true),
+            or(
+              eq(announcements.targetAudience, 'all'),
+              eq(announcements.targetAudience, targetAudience)
+            )
+          )
         )
-      );
+        .orderBy(desc(announcements.isPinned), desc(announcements.createdAt))
+        .limit(limit);
+    } else {
+      return await db.select().from(announcements)
+        .where(eq(announcements.isActive, true))
+        .orderBy(desc(announcements.isPinned), desc(announcements.createdAt))
+        .limit(limit);
     }
-    
-    return await query
-      .orderBy(desc(announcements.isPinned), desc(announcements.createdAt))
-      .limit(limit);
   }
 
   async updateAnnouncement(id: string, updates: Partial<InsertAnnouncement>): Promise<Announcement | undefined> {
