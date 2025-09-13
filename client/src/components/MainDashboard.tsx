@@ -213,6 +213,8 @@ export default function MainDashboard({ userRole, userName, userAvatar }: MainDa
                 status: 'present',
                 checkInTime: '08:30'
               }}
+              userId={userRole === 'student' ? 'STU001' : userRole === 'teacher' ? 'TCH001' : 'PRN001'}
+              userName={userName}
             />
           </TabsContent>
 
